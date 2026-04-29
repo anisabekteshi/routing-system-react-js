@@ -1,0 +1,14 @@
+{
+    "courses":[
+        {
+            "id":1,
+            "name":"react js",
+            "desc":"react js library"
+        },
+        {
+            "id":2,
+            "name":"angular",
+            "desc":"angular library"
+        }
+    ]
+}

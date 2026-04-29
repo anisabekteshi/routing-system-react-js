@@ -6,6 +6,8 @@ import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
 import Layout from './components/Layout'
 import Home from './pages/Home'
+import Courses from './pages/Courses'
+
 
 function App() {
 
@@ -18,6 +20,7 @@ function App() {
           <Route path='/about' element={<About/>}/>
           <Route path='/contact' element={<Contact/>}/>
           <Route path='/notfound' element={<NotFound/>}/>
+          <Route path='/courses' element={<Courses/>}/>
         </Routes>
         </Layout>  
     </>
